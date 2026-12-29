@@ -9,7 +9,7 @@
 
 <h1 align="center">DataPlot for Java</h1>
 
-<p align="center">Record what happens in your backend, such as payments and jobs.<br>For Spring and anything else on the JVM. For Android there is <a href="https://github.com/usedataplot/dataplot-kotlin">Kotlin</a>.</p>
+<p align="center">Record what happens in your backend, such as payments and jobs.<br>For Spring and anything else on the JVM. Android has an SDK of its own, for Kotlin.</p>
 
 <p align="center">
   <a href="https://github.com/usedataplot/dataplot-java/actions/workflows/ci.yml"><img alt="Tests" src="https://img.shields.io/github/actions/workflow/status/usedataplot/dataplot-java/ci.yml?branch=main&style=flat-square&label=tests&labelColor=1f2937"></a>
