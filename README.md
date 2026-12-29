@@ -36,7 +36,7 @@ repositories {
 }
 
 dependencies {
-    implementation("com.github.usedataplot:dataplot-java:v0.1.0")
+    implementation("com.github.usedataplot:dataplot-java:v0.1.1")
 }
 ```
 
@@ -53,7 +53,7 @@ With Maven:
 <dependency>
   <groupId>com.github.usedataplot</groupId>
   <artifactId>dataplot-java</artifactId>
-  <version>v0.1.0</version>
+  <version>v0.1.1</version>
 </dependency>
 ```
 

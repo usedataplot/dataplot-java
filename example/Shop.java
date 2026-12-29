@@ -1,5 +1,5 @@
 // mvn package -DskipTests
-// DATAPLOT_KEY=dp_… DATAPLOT_HOST=https://… java -cp target/dataplot-java-0.1.0.jar example/Shop.java
+// DATAPLOT_KEY=dp_… DATAPLOT_HOST=https://… java -cp target/dataplot-java-0.1.1.jar example/Shop.java
 import com.sun.net.httpserver.HttpServer;
 import io.github.usedataplot.server.DataPlot;
 import io.github.usedataplot.server.DataPlotOptions;

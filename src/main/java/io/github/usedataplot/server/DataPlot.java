@@ -10,7 +10,7 @@ package io.github.usedataplot.server;
  */
 public final class DataPlot {
     /** Sent with every event. */
-    public static final String VERSION = "0.1.0";
+    public static final String VERSION = "0.1.1";
 
     private static volatile DataPlotClient shared;
 

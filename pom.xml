@@ -6,7 +6,7 @@
 
   <groupId>io.github.usedataplot</groupId>
   <artifactId>dataplot-java</artifactId>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
 
   <name>DataPlot for Java</name>
   <description>The DataPlot SDK for Java: product analytics with privacy rules built in</description>
